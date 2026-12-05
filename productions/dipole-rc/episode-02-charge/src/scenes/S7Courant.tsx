@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame, interpolate } from "remotion";
-import { Eq } from "../components/Eq";
+import { Eq, hl } from "../components/Eq";
 import { Graph } from "../components/Graph";
 import { theme, uC, iC, PHYS } from "../theme";
 import { prog, appear } from "../anim";
@@ -33,7 +33,7 @@ export const S7Courant: React.FC<SceneProps> = ({ beats }) => {
           ]} />
       </div>
       <div style={{ position: "absolute", left: 1060, top: 230, display: "flex", flexDirection: "column", gap: 40 }}>
-        <div style={appear(prog(f, beats[0] + 20, 20))}><Eq tex="i = C\,\dfrac{du_C}{dt} = C\cdot\dfrac{E}{\tau}\,e^{-t/\tau}" size={44} /></div>
+        <div style={appear(prog(f, beats[0] + 20, 20))}><Eq tex={`i = C\\,${hl("\\dfrac{du_C}{dt}", "green", prog(f, beats[0] + 50, 15))} = C\\cdot${hl("\\dfrac{E}{\\tau}\\,e^{-t/\\tau}", "green", prog(f, beats[0] + 90, 15))}`} size={44} /></div>
         <div style={appear(prog(f, beats[1] + 20, 24))}><Eq tex="i(t) = \dfrac{E}{R}\,e^{-t/\tau}" size={62} boxed boxColor={theme.teal} /></div>
         <div style={appear(prog(f, beats[2] + 40, 20))}><Eq tex="i(0^+) = \dfrac{E}{R} = \dfrac{6}{1\,000} = 6\times10^{-3}\ \mathrm{A} = 6\ \mathrm{mA}" size={32} /></div>
         <div style={{ ...appear(disc), background: "#E6F6F3", borderLeft: `6px solid ${theme.teal}`, padding: "14px 22px", borderRadius: 8, fontSize: 28, maxWidth: 720 }}>

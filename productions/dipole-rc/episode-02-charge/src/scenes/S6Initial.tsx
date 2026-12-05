@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame, interpolate } from "remotion";
-import { Eq } from "../components/Eq";
+import { Eq, hl } from "../components/Eq";
 import { Graph } from "../components/Graph";
 import { theme, uC, PHYS } from "../theme";
 import { prog, appear } from "../anim";
@@ -23,7 +23,7 @@ export const S6Initial: React.FC<SceneProps> = ({ beats }) => {
           caption="Courbe théorique" />
       </div>
       <div style={{ position: "absolute", left: 1040, top: 220, display: "flex", flexDirection: "column", gap: 34 }}>
-        <div style={appear(prog(f, beats[0] + 20, 20))}><Eq tex="u_C(0) = A\,e^{0} + B = A + E = 0" size={46} /></div>
+        <div style={appear(prog(f, beats[0] + 20, 20))}><Eq tex={`u_C(0) = A\\,e^{0} + ${hl("B", "pink", prog(f, beats[0] + 40, 15))} = A + ${hl("E", "pink", prog(f, beats[0] + 40, 15))} = 0`} size={46} /></div>
         <div style={{ ...appear(prog(f, beats[1] + 10, 20)), background: "#FDEDEC", borderLeft: `6px solid ${theme.red}`, padding: "14px 22px", borderRadius: 8, fontSize: 28, maxWidth: 760 }}>
           La tension <i>u</i><sub>C</sub> est continue : pas de saut à <i>t</i> = 0.
         </div>

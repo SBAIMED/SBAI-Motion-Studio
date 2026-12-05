@@ -7,11 +7,23 @@
       "sentences": [
         {
           "say": "Avant chaque éclair, le flash d'un appareil photo doit d'abord se charger.",
-          "caption": "Avant chaque éclair, le flash d'un appareil photo doit d'abord se charger."
+          "caption": "Avant chaque éclair, le flash d'un appareil photo doit d'abord se charger.",
+          "pauseAfter": 1.0
         },
         {
-          "say": "Pendant ces quelques instants, un composant accumule de l'énergie : le condensateur.",
-          "caption": "Pendant ces quelques instants, un composant accumule de l'énergie : le condensateur."
+          "say": "Regardons à l'intérieur : une pile, une carte électronique, le tube du flash, et un composant essentiel.",
+          "caption": "À l'intérieur : une pile, une carte électronique, le tube du flash… et un composant essentiel.",
+          "pauseAfter": 0.8
+        },
+        {
+          "say": "C'est lui qui stocke l'énergie avant chaque éclair : le condensateur.",
+          "caption": "C'est lui qui stocke l'énergie avant chaque éclair : le condensateur.",
+          "pauseAfter": 3.2
+        },
+        {
+          "say": "Dans un schéma, on le représente par deux traits parallèles : ses deux armatures, séparées par un isolant.",
+          "caption": "Symbole : deux traits parallèles, les deux armatures séparées par un isolant.",
+          "pauseAfter": 0.6
         },
         {
           "say": "Comment sa tension évolue-t-elle au cours du temps ?",
@@ -43,11 +55,46 @@
     },
     {
       "id": "S3",
+      "title": "Le montage réel",
+      "sentences": [
+        {
+          "say": "Réalisons maintenant ce montage au laboratoire.",
+          "caption": "Réalisons maintenant ce montage au laboratoire."
+        },
+        {
+          "say": "La borne plus du générateur, réglé sur six volts, est reliée à la position un de l'inverseur, ka.",
+          "caption": "Borne + du générateur (6 V) → position 1 de l'inverseur K."
+        },
+        {
+          "say": "La borne commune de l'inverseur est reliée au conducteur ohmique de un kilo-ohm, puis à la borne plus du condensateur de cent microfarads.",
+          "caption": "Borne commune de K → conducteur ohmique 1 kΩ → borne + du condensateur 100 µF."
+        },
+        {
+          "say": "La borne moins du condensateur revient à la borne moins du générateur : on respecte la polarité du condensateur.",
+          "caption": "Borne − du condensateur → borne − du générateur : on respecte la polarité."
+        },
+        {
+          "say": "L'interface d'acquisition mesure la tension, u cé : sa voie d'entrée est reliée à la borne plus du condensateur, et sa masse à la borne moins.",
+          "caption": "ExAO : voie d'entrée sur la borne +, masse sur la borne − du condensateur."
+        },
+        {
+          "say": "On lance l'enregistrement, puis on bascule l'inverseur en position un.",
+          "caption": "On lance l'enregistrement, puis on bascule K en position 1."
+        },
+        {
+          "say": "La courbe de, u cé, s'affiche aussitôt à l'écran.",
+          "caption": "La courbe de u_C s'affiche aussitôt à l'écran.",
+          "pauseAfter": 1.0
+        }
+      ]
+    },
+    {
+      "id": "S4",
       "title": "Observation",
       "sentences": [
         {
-          "say": "Branchons un système d'acquisition aux bornes du condensateur.",
-          "caption": "Branchons un système d'acquisition aux bornes du condensateur."
+          "say": "Agrandissons la courbe obtenue.",
+          "caption": "Agrandissons la courbe obtenue."
         },
         {
           "say": "La tension, u cé, ne passe pas instantanément de zéro à, E.",
@@ -60,7 +107,7 @@
       ]
     },
     {
-      "id": "S4",
+      "id": "S5",
       "title": "L'équation différentielle",
       "sentences": [
         {
@@ -90,7 +137,7 @@
       ]
     },
     {
-      "id": "S5",
+      "id": "S6",
       "title": "Résolution",
       "sentences": [
         {
@@ -116,7 +163,7 @@
       ]
     },
     {
-      "id": "S6",
+      "id": "S7",
       "title": "Condition initiale",
       "sentences": [
         {
@@ -138,7 +185,7 @@
       ]
     },
     {
-      "id": "S7",
+      "id": "S8",
       "title": "Le courant",
       "sentences": [
         {
@@ -160,7 +207,7 @@
       ]
     },
     {
-      "id": "S8",
+      "id": "S9",
       "title": "Régimes",
       "sentences": [
         {
@@ -178,7 +225,7 @@
       ]
     },
     {
-      "id": "S9",
+      "id": "S10",
       "title": "Récapitulatif",
       "sentences": [
         {

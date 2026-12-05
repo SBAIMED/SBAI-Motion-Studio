@@ -1,6 +1,6 @@
 # Le dipôle RC — Épisode 2 : la charge du condensateur
 
-Motion Lesson pour 2ème Bac Sciences Physiques (PC). Durée ≈ 4 min 28 s, 1920×1080, 30 fps.
+Motion Lesson pour 2ème Bac Sciences Physiques (PC). Durée ≈ 5 min 33 s, 1920×1080, 30 fps, 10 scènes.
 
 - Script et storyboard validés : [Épisode 2 — Charge du condensateur : script et storyboard](https://claude.ai/artifact/Y9j5eo6QcXFbUiCddx7G1n) (document privé du projet).
 - Valeurs d'illustration (choisies, non mesurées) : E = 6 V, R = 1 kΩ, C = 100 µF, τ = 0,1 s. Toutes les courbes sont calculées à partir du modèle (`src/theme.ts`).
@@ -11,8 +11,8 @@ Motion Lesson pour 2ème Bac Sciences Physiques (PC). Durée ≈ 4 min 28 s, 192
 |---|---|
 | `src/data/narration.json` | Texte prononcé (`say`, forme orale des symboles) et sous-titres (`caption`) par phrase |
 | `src/data/timeline.json` | Généré : durée de chaque scène et frame de départ de chaque phrase |
-| `src/components/` | Circuit RC, graphe exact, équations KaTeX, sous-titres, cadre de scène |
-| `src/scenes/S1…S9` | Une scène = un composant ; les animations sont calées sur les phrases (`beats`) |
+| `src/components/` | Circuit RC, graphe exact, équations KaTeX avec surligneur fluo (`hl`), condensateur 3D (Three.js), sous-titres, cadre de scène |
+| `src/scenes/` | Une scène = un composant ; les animations sont calées sur les phrases (`beats`). `S3Reel` : montage réel (bornes et câblage fidèles au schéma) |
 | `scripts/generate_audio.py` | Narration Piper TTS → `public/audio/S*.mp3` + `timeline.json` |
 
 ## Régénérer la voix
@@ -36,4 +36,4 @@ npm run studio
 npm run render   # → out/episode-02-charge.mp4
 ```
 
-Sur une machine sans Chrome Headless Shell téléchargeable, ajouter `--browser-executable=/usr/bin/google-chrome`.
+Sur une machine sans Chrome Headless Shell téléchargeable, ajouter `--browser-executable=/usr/bin/google-chrome`. Sans GPU (cloud), ajouter `--gl=swangle` pour la scène 3D.

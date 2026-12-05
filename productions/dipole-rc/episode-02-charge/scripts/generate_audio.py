@@ -8,7 +8,7 @@ FPS = 30
 SR = 48000
 LEAD = {"S1": 2.0, "default": 0.6}
 GAP = 0.5
-TAIL = {"S1": 3.5, "S3": 2.0, "S9": 4.0, "default": 1.2}
+TAIL = {"S1": 3.5, "S3": 1.5, "S4": 2.0, "S10": 4.5, "default": 1.2}
 
 if not shutil.which("ffmpeg"):
     sys.exit("FFmpeg est requis (sudo apt install ffmpeg / brew install ffmpeg).")
@@ -39,8 +39,8 @@ for sc in data["scenes"]:
         d = dur(wav)
         beats.append(round(t * FPS))
         captions.append({"from": round(t * FPS), "to": round((t + d) * FPS), "text": s["caption"]})
-        parts.append((t, wav)); t += d + GAP
-    total = t - GAP + tail
+        parts.append((t, wav)); t += d + GAP + float(s.get("pauseAfter", 0))
+    total = t - GAP - float(sc["sentences"][-1].get("pauseAfter", 0)) + tail
     frames = round(total * FPS)
     # assemble scene audio with exact offsets
     inputs, filters = [], []
