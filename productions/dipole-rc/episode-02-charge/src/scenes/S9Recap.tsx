@@ -27,7 +27,7 @@ export const S9Recap: React.FC<SceneProps> = ({ beats, duration }) => {
         Retenons l'essentiel
       </div>
       <div style={{ position: "absolute", top: 175, width: "100%", display: "flex", justifyContent: "center", ...appear(ode) }}>
-        <Eq tex="\boldsymbol{RC\,\dfrac{du_C}{dt} + u_C = E}\qquad \boldsymbol{\tau = RC}" size={42} boxed />
+        <Eq tex="\boldsymbol{q = C\,u_C}\qquad \boldsymbol{i = C\,\dfrac{du_C}{dt}}\qquad \boldsymbol{RC\,\dfrac{du_C}{dt} + u_C = E}\qquad \boldsymbol{\tau = RC}" size={36} boxed />
       </div>
 
       {/* u_C(t) */}

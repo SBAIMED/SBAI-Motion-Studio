@@ -8,7 +8,7 @@ FPS = 30
 SR = 48000
 LEAD = {"S1": 2.0, "default": 0.6}
 GAP = 0.5
-TAIL = {"S1": 3.5, "S3": 1.5, "S4": 2.0, "S10": 4.5, "default": 1.2}
+TAIL = {"S1": 3.5, "S3": 1.5, "S4": 2.0, "S5": 1.5, "S13": 4.5, "default": 1.2}
 
 if not shutil.which("ffmpeg"):
     sys.exit("FFmpeg est requis (sudo apt install ffmpeg / brew install ffmpeg).")

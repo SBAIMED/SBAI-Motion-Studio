@@ -15,18 +15,21 @@ const P = {
   cPlus: [1180, 545], cMinus: [1300, 545],
   ea0: [700, 600], gnd: [790, 600], usb: [916, 635], pcUsb: [1480, 649],
 } as const;
-type Pt = readonly [number, number];
+export type Pt = readonly [number, number];
 
-const Wire: React.FC<{ a: Pt; b: Pt; c1: Pt; c2: Pt; color: string; p: number; w?: number }> = ({ a, b, c1, c2, color, p, w = 7 }) => (
+export const Wire: React.FC<{ a: Pt; b: Pt; c1: Pt; c2: Pt; color: string; p: number; w?: number; d?: string }> = ({ a, b, c1, c2, color, p, w = 7, d }) => {
+  const path = d ?? `M${a[0]} ${a[1]} C${c1[0]} ${c1[1]} ${c2[0]} ${c2[1]} ${b[0]} ${b[1]}`;
+  return (
   <g opacity={p > 0 ? 1 : 0}>
-    <path d={`M${a[0]} ${a[1]} C${c1[0]} ${c1[1]} ${c2[0]} ${c2[1]} ${b[0]} ${b[1]}`} fill="none" stroke="rgba(0,0,0,0.18)" strokeWidth={w + 3} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} transform="translate(3,5)" />
-    <path d={`M${a[0]} ${a[1]} C${c1[0]} ${c1[1]} ${c2[0]} ${c2[1]} ${b[0]} ${b[1]}`} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+    <path d={path} fill="none" stroke="rgba(0,0,0,0.18)" strokeWidth={w + 3} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} transform="translate(3,5)" />
+    <path d={path} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
     <circle cx={a[0]} cy={a[1]} r={9} fill={color} stroke="#333" strokeWidth={1.5} />
     {p > 0.98 && <circle cx={b[0]} cy={b[1]} r={9} fill={color} stroke="#333" strokeWidth={1.5} />}
   </g>
-);
+  );
+};
 
-const Socket: React.FC<{ at: Pt; color: string; label?: string; dy?: number; dx?: number; fill?: string }> = ({ at, color, label, dy = 30, dx = 0, fill = theme.ink }) => (
+export const Socket: React.FC<{ at: Pt; color: string; label?: string; dy?: number; dx?: number; fill?: string }> = ({ at, color, label, dy = 30, dx = 0, fill = theme.ink }) => (
   <g>
     <circle cx={at[0]} cy={at[1]} r={13} fill={color} stroke="#222" strokeWidth={2} />
     <circle cx={at[0]} cy={at[1]} r={5} fill="#111" />
@@ -34,7 +37,7 @@ const Socket: React.FC<{ at: Pt; color: string; label?: string; dy?: number; dx?
   </g>
 );
 
-const Tag: React.FC<{ x: number; y: number; children: React.ReactNode }> = ({ x, y, children }) => (
+export const Tag: React.FC<{ x: number; y: number; children: React.ReactNode }> = ({ x, y, children }) => (
   <text x={x} y={y} textAnchor="middle" fontSize={22} fontWeight={600} fill={theme.navy} fontFamily={theme.font}>{children}</text>
 );
 

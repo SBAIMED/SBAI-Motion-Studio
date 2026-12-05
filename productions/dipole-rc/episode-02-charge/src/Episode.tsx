@@ -6,6 +6,9 @@ import { S1Hook } from "./scenes/S1Hook";
 import { S2Montage } from "./scenes/S2Montage";
 import { S3Reel } from "./scenes/S3Reel";
 import { S3Observation } from "./scenes/S3Observation";
+import { SCapExp } from "./scenes/SCapExp";
+import { SCapRelation } from "./scenes/SCapRelation";
+import { SCapCourant } from "./scenes/SCapCourant";
 import { S4Equation } from "./scenes/S4Equation";
 import { S5Resolution } from "./scenes/S5Resolution";
 import { S6Initial } from "./scenes/S6Initial";
@@ -15,8 +18,9 @@ import { S9Recap } from "./scenes/S9Recap";
 import { SceneProps } from "./scenes/types";
 
 const COMPONENTS: Record<string, React.FC<SceneProps>> = {
-  S1: S1Hook, S2: S2Montage, S3: S3Reel, S4: S3Observation, S5: S4Equation, S6: S5Resolution,
-  S7: S6Initial, S8: S7Courant, S9: S8Regimes, S10: S9Recap,
+  S1: S1Hook, S2: S2Montage, S3: S3Reel, S4: S3Observation,
+  S5: SCapExp, S6: SCapRelation, S7: SCapCourant,
+  S8: S4Equation, S9: S5Resolution, S10: S6Initial, S11: S7Courant, S12: S8Regimes, S13: S9Recap,
 };
 
 export const Episode02Charge: React.FC = () => (

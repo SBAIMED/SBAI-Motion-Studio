@@ -1,6 +1,6 @@
 # Le dipôle RC — Épisode 2 : la charge du condensateur
 
-Motion Lesson pour 2ème Bac Sciences Physiques (PC). Durée ≈ 5 min 33 s, 1920×1080, 30 fps, 10 scènes.
+Motion Lesson pour 2ème Bac Sciences Physiques (PC). Durée ≈ 8 min 36 s, 1920×1080, 30 fps, 13 scènes (dont 3 sur la capacité : charge à courant constant, q = C·u_C, i = C·du_C/dt).
 
 - Script et storyboard validés : [Épisode 2 — Charge du condensateur : script et storyboard](https://claude.ai/artifact/Y9j5eo6QcXFbUiCddx7G1n) (document privé du projet).
 - Valeurs d'illustration (choisies, non mesurées) : E = 6 V, R = 1 kΩ, C = 100 µF, τ = 0,1 s. Toutes les courbes sont calculées à partir du modèle (`src/theme.ts`).
@@ -12,7 +12,7 @@ Motion Lesson pour 2ème Bac Sciences Physiques (PC). Durée ≈ 5 min 33 s, 192
 | `src/data/narration.json` | Texte prononcé (`say`, forme orale des symboles) et sous-titres (`caption`) par phrase |
 | `src/data/timeline.json` | Généré : durée de chaque scène et frame de départ de chaque phrase |
 | `src/components/` | Circuit RC, graphe exact, équations KaTeX avec surligneur fluo (`hl`), condensateur 3D (Three.js), sous-titres, cadre de scène |
-| `src/scenes/` | Une scène = un composant ; les animations sont calées sur les phrases (`beats`). `S3Reel` : montage réel (bornes et câblage fidèles au schéma) |
+| `src/scenes/` | Une scène = un composant ; les animations sont calées sur les phrases (`beats`). `S3Reel` : montage réel (bornes et câblage fidèles au schéma) ; `SCapExp`, `SCapRelation`, `SCapCourant` : recherche de la capacité (valeurs dans `capData.ts`, I₀ = 50 µA) |
 | `scripts/generate_audio.py` | Narration Piper TTS → `public/audio/S*.mp3` + `timeline.json` |
 
 ## Régénérer la voix

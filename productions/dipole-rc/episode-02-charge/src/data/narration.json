@@ -108,6 +108,106 @@
     },
     {
       "id": "S5",
+      "title": "À la recherche de la capacité C",
+      "sentences": [
+        {
+          "say": "Pour expliquer cette courbe, il nous faut une grandeur clé du condensateur : sa capacité, cé. Partons à sa recherche.",
+          "caption": "Pour expliquer cette courbe, il faut une grandeur clé : la capacité C. Partons à sa recherche."
+        },
+        {
+          "say": "Au cours de la charge, l'armature A porte une charge positive, ku, et l'armature B la charge opposée, moins ku. C'est la quantité d'électricité stockée par le condensateur.",
+          "caption": "Armature A : charge q > 0 ; armature B : charge −q. q est la quantité d'électricité stockée."
+        },
+        {
+          "say": "Pour relier, ku, et, u cé, on charge le condensateur, initialement déchargé, avec un générateur de courant : il débite une intensité constante, I zéro, égale à cinquante microampères.",
+          "caption": "On charge le condensateur (initialement déchargé) avec un générateur de courant : I₀ = 50 µA, constante."
+        },
+        {
+          "say": "Le générateur est monté en série avec un interrupteur, ka, un ampèremètre, et le condensateur, en respectant sa polarité.",
+          "caption": "En série : générateur de courant, interrupteur K, ampèremètre, condensateur (polarité respectée)."
+        },
+        {
+          "say": "Un voltmètre, branché aux bornes du condensateur, mesure la tension, u cé.",
+          "caption": "Un voltmètre branché aux bornes du condensateur mesure u_C."
+        },
+        {
+          "say": "À l'instant, té égale zéro, on ferme l'interrupteur et on déclenche le chronomètre. L'ampèremètre indique une intensité constante.",
+          "caption": "À t = 0, on ferme K et on déclenche le chronomètre. L'ampèremètre indique une intensité constante."
+        },
+        {
+          "say": "Toutes les deux secondes, on relève la tension, u cé : elle augmente régulièrement.",
+          "caption": "Toutes les 2 s, on relève u_C : elle augmente régulièrement.",
+          "pauseAfter": 2.5
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "La relation q = C·u_C",
+      "sentences": [
+        {
+          "say": "L'intensité étant constante, la charge de l'armature A croît proportionnellement au temps : ku, égale, I zéro, fois té.",
+          "caption": "I₀ constante : la charge de l'armature A vaut q = I₀·t"
+        },
+        {
+          "say": "Calculons, ku, pour chaque mesure. Par exemple, à quatre secondes : cinquante microampères fois quatre secondes, soit deux cents microcoulombs.",
+          "caption": "Exemple : t = 4 s → q = 50 µA × 4 s = 200 µC"
+        },
+        {
+          "say": "Traçons maintenant la charge, ku, en fonction de la tension, u cé.",
+          "caption": "Traçons q en fonction de u_C."
+        },
+        {
+          "say": "Les points sont alignés sur une droite qui passe par l'origine : la charge, ku, est proportionnelle à la tension, u cé.",
+          "caption": "Droite passant par l'origine : q est proportionnelle à u_C."
+        },
+        {
+          "say": "Le coefficient de proportionnalité est la capacité, cé, du condensateur : ku, égale, cé fois u cé.",
+          "caption": "Le coefficient directeur est la capacité C du condensateur : q = C·u_C"
+        },
+        {
+          "say": "Sur la droite, pour, u cé, égale quatre volts, ku vaut quatre cents microcoulombs. Donc, cé, égale cent microfarads : c'est bien la valeur inscrite sur le condensateur.",
+          "caption": "C = 400 µC / 4 V = 100 µF : c'est la valeur inscrite sur le condensateur."
+        },
+        {
+          "say": "La capacité s'exprime en farads : un farad, égale, un coulomb par volt. En pratique, on utilise souvent le microfarad.",
+          "caption": "Unité : le farad (F). 1 F = 1 C/V ; en pratique, on utilise souvent le µF."
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "title": "De la charge au courant",
+      "sentences": [
+        {
+          "say": "Revenons au circuit de charge erre cé. Le courant, i, est orienté vers l'armature A.",
+          "caption": "Retour au circuit RC : le courant i est orienté vers l'armature A."
+        },
+        {
+          "say": "Pendant une très courte durée, dé té, une petite charge, dé ku, arrive sur l'armature A.",
+          "caption": "Pendant une très courte durée dt, une charge dq arrive sur l'armature A."
+        },
+        {
+          "say": "L'intensité du courant est le débit de charge : i, égale, dé ku sur dé té.",
+          "caption": "L'intensité est le débit de charge : i = dq/dt"
+        },
+        {
+          "say": "Remplaçons, ku, par, cé fois u cé.",
+          "caption": "On remplace q par C·u_C."
+        },
+        {
+          "say": "La capacité, cé, est constante : elle sort de la dérivée. On obtient : i, égale, cé fois, dé u cé sur dé té.",
+          "caption": "C est constante, elle sort de la dérivée : i = C·du_C/dt"
+        },
+        {
+          "say": "Pendant la charge, u cé augmente : sa dérivée est positive, donc l'intensité, i, est positive dans le sens choisi.",
+          "caption": "Pendant la charge, du_C/dt > 0, donc i > 0 dans le sens choisi.",
+          "pauseAfter": 0.5
+        }
+      ]
+    },
+    {
+      "id": "S8",
       "title": "L'équation différentielle",
       "sentences": [
         {
@@ -119,12 +219,12 @@
           "caption": "Loi d'Ohm : u_R = R·i"
         },
         {
-          "say": "Or l'intensité du courant est la dérivée de la charge par rapport au temps : i, égale, dé ku sur dé té.",
-          "caption": "L'intensité est la dérivée de la charge : i = dq/dt"
+          "say": "Nous l'avons établi : i, égale, dé ku sur dé té,",
+          "caption": "Nous l'avons établi : i = dq/dt"
         },
         {
-          "say": "Et comme, ku, égale, cé fois u cé, on obtient : i, égale, cé fois, dé u cé sur dé té.",
-          "caption": "Comme q = C·u_C : i = C·du_C/dt"
+          "say": "et, comme, ku, égale, cé fois u cé : i, égale, cé fois, dé u cé sur dé té.",
+          "caption": "et comme q = C·u_C : i = C·du_C/dt"
         },
         {
           "say": "En remplaçant, on obtient l'équation différentielle : erre cé, fois, dé u cé sur dé té, plus u cé, égale E.",
@@ -137,7 +237,7 @@
       ]
     },
     {
-      "id": "S6",
+      "id": "S9",
       "title": "Résolution",
       "sentences": [
         {
@@ -163,7 +263,7 @@
       ]
     },
     {
-      "id": "S7",
+      "id": "S10",
       "title": "Condition initiale",
       "sentences": [
         {
@@ -185,7 +285,7 @@
       ]
     },
     {
-      "id": "S8",
+      "id": "S11",
       "title": "Le courant",
       "sentences": [
         {
@@ -207,7 +307,7 @@
       ]
     },
     {
-      "id": "S9",
+      "id": "S12",
       "title": "Régimes",
       "sentences": [
         {
@@ -225,7 +325,7 @@
       ]
     },
     {
-      "id": "S10",
+      "id": "S13",
       "title": "Récapitulatif",
       "sentences": [
         {
@@ -233,8 +333,8 @@
           "caption": "Retenons l'essentiel."
         },
         {
-          "say": "Pendant la charge, u cé vérifie : erre cé, fois, dé u cé sur dé té, plus u cé, égale E.",
-          "caption": "RC·du_C/dt + u_C = E"
+          "say": "Pendant la charge, avec, ku, égale, cé fois u cé, et, i, égale, cé fois, dé u cé sur dé té, la tension, u cé, vérifie : erre cé, fois, dé u cé sur dé té, plus u cé, égale E.",
+          "caption": "q = C·u_C et i = C·du_C/dt ; pendant la charge : RC·du_C/dt + u_C = E"
         },
         {
           "say": "Sa solution est : u cé de té, égale, E fois, un moins exponentielle de moins té sur tau, avec, tau, égale, erre cé.",
