@@ -2,7 +2,7 @@
 
 Motion Lesson pour 2ème Bac Sciences Physiques (PC). Durée ≈ 4 min 28 s, 1920×1080, 30 fps.
 
-- Script et storyboard validés : document « Épisode 2 — Charge du condensateur : script et storyboard ».
+- Script et storyboard validés : [Épisode 2 — Charge du condensateur : script et storyboard](https://claude.ai/artifact/Y9j5eo6QcXFbUiCddx7G1n) (document privé du projet).
 - Valeurs d'illustration (choisies, non mesurées) : E = 6 V, R = 1 kΩ, C = 100 µF, τ = 0,1 s. Toutes les courbes sont calculées à partir du modèle (`src/theme.ts`).
 
 ## Structure
@@ -18,6 +18,8 @@ Motion Lesson pour 2ème Bac Sciences Physiques (PC). Durée ≈ 4 min 28 s, 192
 ## Régénérer la voix
 
 Voix : Piper `fr_FR-tom-medium` (voix masculine, hors ligne). Le modèle est disponible dans les archives `vits-piper-fr_FR-tom-medium` de sherpa-onnx.
+
+Prérequis : Python 3, FFmpeg (`sudo apt install ffmpeg` ou `brew install ffmpeg`).
 
 ```bash
 pip install piper-tts

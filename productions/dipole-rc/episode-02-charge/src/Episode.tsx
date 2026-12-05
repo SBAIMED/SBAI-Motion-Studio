@@ -23,6 +23,7 @@ export const Episode02Charge: React.FC = () => (
     <Series>
       {timeline.scenes.map((s, k) => {
         const C = COMPONENTS[s.id];
+        if (!C) throw new Error(`Scène inconnue dans timeline.json : ${s.id}`);
         return (
           <Series.Sequence key={s.id} durationInFrames={s.durationInFrames} name={`${s.id} ${s.title}`}>
             <SceneFrame title={s.title} index={k + 1} duration={s.durationInFrames} captions={s.captions} hideHeader={s.id === "S1"}>

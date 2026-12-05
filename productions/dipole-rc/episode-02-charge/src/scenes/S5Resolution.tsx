@@ -32,10 +32,13 @@ export const S5Resolution: React.FC<SceneProps> = ({ beats }) => {
           <Eq tex="A\,e^{-t/\tau}\left(1 - \dfrac{RC}{\tau}\right) + B = E" size={52} style={{ background: fact > 0 ? "#FFF4DF" : undefined, borderRadius: 10, padding: "6px 16px" }} />
         </div>
       </div>
-      <div style={{ position: "absolute", left: 1260, top: 420, display: "flex", flexDirection: "column", gap: 34 }}>
+      <div style={{ position: "absolute", left: 1260, top: 380, display: "flex", flexDirection: "column", gap: 34 }}>
         <div style={{ fontSize: 26, color: theme.gray, ...appear(id) }}>Vraie pour tout <i>t</i> :</div>
         <div style={appear(prog(f, beats[3] + 120, 20))}><Eq tex="B = E" size={60} boxed /></div>
         <div style={appear(prog(f, beats[3] + 170, 20))}><Eq tex="\tau = RC" size={60} boxed /></div>
+        <div style={{ ...appear(prog(f, beats[3] + 190, 20)), fontSize: 22, color: theme.gray, maxWidth: 560 }}>
+          car <i>A</i> ≠ 0 : sinon <i>u</i><sub>C</sub> = <i>E</i> à tout instant, ce qui contredit <i>u</i><sub>C</sub>(0) = 0.
+        </div>
         <div style={{ ...appear(p(4)), fontSize: 28, color: theme.navy, fontWeight: 600 }}>
           τ : constante de temps
           <div style={{ marginTop: 10 }}><Eq tex="\tau = 1\,000 \times 100\times10^{-6} = 0{,}1\ \mathrm{s}" size={34} color={theme.blue} /></div>

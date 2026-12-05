@@ -1,7 +1,7 @@
 """Génère la narration (Piper TTS) et la timeline des scènes.
 Usage : python scripts/generate_audio.py <dossier_voix_piper> [length_scale]
 """
-import json, subprocess, sys, wave, pathlib, glob
+import json, re, shutil, subprocess, sys, wave, pathlib, glob
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FPS = 30
@@ -10,6 +10,8 @@ LEAD = {"S1": 2.0, "default": 0.6}
 GAP = 0.5
 TAIL = {"S1": 3.5, "S3": 2.0, "S9": 4.0, "default": 1.2}
 
+if not shutil.which("ffmpeg"):
+    sys.exit("FFmpeg est requis (sudo apt install ffmpeg / brew install ffmpeg).")
 voice_dir = pathlib.Path(sys.argv[1])
 length_scale = sys.argv[2] if len(sys.argv) > 2 else "1.08"
 model = glob.glob(str(voice_dir / "*.onnx"))[0]
@@ -24,6 +26,8 @@ def dur(p):
 timeline = {"fps": FPS, "scenes": []}
 for sc in data["scenes"]:
     sid = sc["id"]
+    if not re.fullmatch(r"S\d+", sid):
+        sys.exit(f"Identifiant de scène invalide : {sid!r} (attendu S1, S2, …)")
     lead = LEAD.get(sid, LEAD["default"]); tail = TAIL.get(sid, TAIL["default"])
     parts, beats, captions = [], [], []
     t = lead

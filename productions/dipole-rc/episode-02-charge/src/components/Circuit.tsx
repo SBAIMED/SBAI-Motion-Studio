@@ -15,7 +15,7 @@ export type CircuitProps = {
   current?: number; // opacité flèche i
   showE?: number; showUR?: number; showUC?: number;
   charge?: number; // 0→1 charges sur les armatures
-  flow?: number; // phase du déplacement des porteurs (unités de longueur)
+  flow?: number; // phase des marqueurs du sens conventionnel du courant
   flowOpacity?: number;
   probe?: number; // boîtier d'acquisition
   highlightC?: number;
@@ -28,7 +28,8 @@ const W = 4; // épaisseur des traits
 const PIVOT = { x: 300, y: 100 };
 const BLADE = 70;
 
-// Chemins du courant (sens conventionnel), arrêtés aux armatures : rien ne traverse l'isolant.
+// Les points marquent le sens CONVENTIONNEL du courant (pas le mouvement des électrons, qui est inverse).
+// Chemins arrêtés aux armatures : rien ne traverse l'isolant.
 const PATH_TOP: [number, number][] = [[120, 225], [120, 100], [650, 100], [650, 238]];
 const PATH_BOT: [number, number][] = [[650, 264], [650, 400], [120, 400], [120, 247]];
 

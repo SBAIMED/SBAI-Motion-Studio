@@ -19,6 +19,9 @@ export const S3Observation: React.FC<SceneProps> = ({ beats }) => {
       <div style={{ position: "absolute", left: 40, top: 230 }}>
         <Circuit switchPos={1} current={1} probe={prog(f, beats[0] + 20, 20)} charge={q} flow={q * 700} flowOpacity={p > 0 ? Math.min(1, (3 * iC(t)) / (PHYS.E / PHYS.R)) : 0} width={820} />
       </div>
+      <div style={{ position: "absolute", left: 70, top: 780, fontSize: 22, color: theme.teal, opacity: p > 0 ? 1 : 0 }}>
+        ● Points : sens conventionnel du courant (les électrons circulent en sens inverse)
+      </div>
       <div style={{ position: "absolute", left: 900, top: 150 }}>
         <Graph
           w={960} h={700} tMax={T_MAX} yMax={7}
