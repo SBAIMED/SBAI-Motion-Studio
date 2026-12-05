@@ -1,0 +1,354 @@
+{
+  "voice": "fr_FR-tom-medium (Piper, voix masculine)",
+  "scenes": [
+    {
+      "id": "S1",
+      "title": "Accroche",
+      "sentences": [
+        {
+          "say": "Avant chaque éclair, le flash d'un appareil photo doit d'abord se charger.",
+          "caption": "Avant chaque éclair, le flash d'un appareil photo doit d'abord se charger.",
+          "pauseAfter": 1.0
+        },
+        {
+          "say": "Regardons à l'intérieur : une pile, une carte électronique, le tube du flash, et un composant essentiel.",
+          "caption": "À l'intérieur : une pile, une carte électronique, le tube du flash… et un composant essentiel.",
+          "pauseAfter": 0.8
+        },
+        {
+          "say": "C'est lui qui stocke l'énergie avant chaque éclair : le condensateur.",
+          "caption": "C'est lui qui stocke l'énergie avant chaque éclair : le condensateur.",
+          "pauseAfter": 3.2
+        },
+        {
+          "say": "Dans un schéma, on le représente par deux traits parallèles : ses deux armatures, séparées par un isolant.",
+          "caption": "Symbole : deux traits parallèles, les deux armatures séparées par un isolant.",
+          "pauseAfter": 0.6
+        },
+        {
+          "say": "Comment sa tension évolue-t-elle au cours du temps ?",
+          "caption": "Comment sa tension évolue-t-elle au cours du temps ?"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Le montage",
+      "sentences": [
+        {
+          "say": "Considérons un générateur idéal de tension, E, un conducteur ohmique de résistance, erre, et un condensateur de capacité, cé, initialement déchargé.",
+          "caption": "Générateur idéal de tension E, conducteur ohmique de résistance R, condensateur de capacité C initialement déchargé."
+        },
+        {
+          "say": "À l'instant, té égale zéro, on bascule l'interrupteur, ka, en position numéro un.",
+          "caption": "À l'instant t = 0, on bascule l'interrupteur K en position 1."
+        },
+        {
+          "say": "Le dipôle erre cé est alors soumis à un échelon de tension.",
+          "caption": "Le dipôle RC est alors soumis à un échelon de tension."
+        },
+        {
+          "say": "Orientons le circuit : le courant, i, circule dans ce sens, et les tensions, u erre, et, u cé, sont fléchées en convention récepteur.",
+          "caption": "Le courant i est orienté ; u_R et u_C sont fléchées en convention récepteur."
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Le montage réel",
+      "sentences": [
+        {
+          "say": "Réalisons maintenant ce montage au laboratoire.",
+          "caption": "Réalisons maintenant ce montage au laboratoire."
+        },
+        {
+          "say": "La borne plus du générateur, réglé sur six volts, est reliée à la position un de l'inverseur, ka.",
+          "caption": "Borne + du générateur (6 V) → position 1 de l'inverseur K."
+        },
+        {
+          "say": "La borne commune de l'inverseur est reliée au conducteur ohmique de un kilo-ohm, puis à la borne plus du condensateur de cent microfarads.",
+          "caption": "Borne commune de K → conducteur ohmique 1 kΩ → borne + du condensateur 100 µF."
+        },
+        {
+          "say": "La borne moins du condensateur revient à la borne moins du générateur : on respecte la polarité du condensateur.",
+          "caption": "Borne − du condensateur → borne − du générateur : on respecte la polarité."
+        },
+        {
+          "say": "L'interface d'acquisition mesure la tension, u cé : sa voie d'entrée est reliée à la borne plus du condensateur, et sa masse à la borne moins.",
+          "caption": "ExAO : voie d'entrée sur la borne +, masse sur la borne − du condensateur."
+        },
+        {
+          "say": "On lance l'enregistrement, puis on bascule l'inverseur en position un.",
+          "caption": "On lance l'enregistrement, puis on bascule K en position 1."
+        },
+        {
+          "say": "La courbe de, u cé, s'affiche aussitôt à l'écran.",
+          "caption": "La courbe de u_C s'affiche aussitôt à l'écran.",
+          "pauseAfter": 1.0
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "Observation",
+      "sentences": [
+        {
+          "say": "Agrandissons la courbe obtenue.",
+          "caption": "Agrandissons la courbe obtenue."
+        },
+        {
+          "say": "La tension, u cé, ne passe pas instantanément de zéro à, E.",
+          "caption": "La tension u_C ne passe pas instantanément de 0 à E."
+        },
+        {
+          "say": "Elle croît d'abord rapidement, puis de plus en plus lentement, et tend vers, E.",
+          "caption": "Elle croît d'abord rapidement, puis de plus en plus lentement, et tend vers E."
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "À la recherche de la capacité C",
+      "sentences": [
+        {
+          "say": "Pour expliquer cette courbe, il nous faut une grandeur clé du condensateur : sa capacité, cé. Partons à sa recherche.",
+          "caption": "Pour expliquer cette courbe, il faut une grandeur clé : la capacité C. Partons à sa recherche."
+        },
+        {
+          "say": "Au cours de la charge, l'armature A porte une charge positive, ku, et l'armature B la charge opposée, moins ku. C'est la quantité d'électricité stockée par le condensateur.",
+          "caption": "Armature A : charge q > 0 ; armature B : charge −q. q est la quantité d'électricité stockée."
+        },
+        {
+          "say": "Pour relier, ku, et, u cé, on charge le condensateur, initialement déchargé, avec un générateur de courant : il débite une intensité constante, I zéro, égale à cinquante microampères.",
+          "caption": "On charge le condensateur (initialement déchargé) avec un générateur de courant : I₀ = 50 µA, constante."
+        },
+        {
+          "say": "Le générateur est monté en série avec un interrupteur, ka, un ampèremètre, et le condensateur, en respectant sa polarité.",
+          "caption": "En série : générateur de courant, interrupteur K, ampèremètre, condensateur (polarité respectée)."
+        },
+        {
+          "say": "Un voltmètre, branché aux bornes du condensateur, mesure la tension, u cé.",
+          "caption": "Un voltmètre branché aux bornes du condensateur mesure u_C."
+        },
+        {
+          "say": "À l'instant, té égale zéro, on ferme l'interrupteur et on déclenche le chronomètre. L'ampèremètre indique une intensité constante.",
+          "caption": "À t = 0, on ferme K et on déclenche le chronomètre. L'ampèremètre indique une intensité constante."
+        },
+        {
+          "say": "Toutes les deux secondes, on relève la tension, u cé : elle augmente régulièrement.",
+          "caption": "Toutes les 2 s, on relève u_C : elle augmente régulièrement.",
+          "pauseAfter": 2.5
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "La relation q = C·u_C",
+      "sentences": [
+        {
+          "say": "L'intensité étant constante, la charge de l'armature A croît proportionnellement au temps : ku, égale, I zéro, fois té.",
+          "caption": "I₀ constante : la charge de l'armature A vaut q = I₀·t"
+        },
+        {
+          "say": "Calculons, ku, pour chaque mesure. Par exemple, à quatre secondes : cinquante microampères fois quatre secondes, soit deux cents microcoulombs.",
+          "caption": "Exemple : t = 4 s → q = 50 µA × 4 s = 200 µC"
+        },
+        {
+          "say": "Traçons maintenant la charge, ku, en fonction de la tension, u cé.",
+          "caption": "Traçons q en fonction de u_C."
+        },
+        {
+          "say": "Les points sont alignés sur une droite qui passe par l'origine : la charge, ku, est proportionnelle à la tension, u cé.",
+          "caption": "Droite passant par l'origine : q est proportionnelle à u_C."
+        },
+        {
+          "say": "Le coefficient de proportionnalité est la capacité, cé, du condensateur : ku, égale, cé fois u cé.",
+          "caption": "Le coefficient directeur est la capacité C du condensateur : q = C·u_C"
+        },
+        {
+          "say": "Sur la droite, pour, u cé, égale quatre volts, ku vaut quatre cents microcoulombs. Donc, cé, égale cent microfarads : c'est bien la valeur inscrite sur le condensateur.",
+          "caption": "C = 400 µC / 4 V = 100 µF : c'est la valeur inscrite sur le condensateur."
+        },
+        {
+          "say": "La capacité s'exprime en farads : un farad, égale, un coulomb par volt. En pratique, on utilise souvent le microfarad.",
+          "caption": "Unité : le farad (F). 1 F = 1 C/V ; en pratique, on utilise souvent le µF."
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "title": "De la charge au courant",
+      "sentences": [
+        {
+          "say": "Revenons au circuit de charge erre cé. Le courant, i, est orienté vers l'armature A.",
+          "caption": "Retour au circuit RC : le courant i est orienté vers l'armature A."
+        },
+        {
+          "say": "Pendant une très courte durée, dé té, une petite charge, dé ku, arrive sur l'armature A.",
+          "caption": "Pendant une très courte durée dt, une charge dq arrive sur l'armature A."
+        },
+        {
+          "say": "L'intensité du courant est le débit de charge : i, égale, dé ku sur dé té.",
+          "caption": "L'intensité est le débit de charge : i = dq/dt"
+        },
+        {
+          "say": "Remplaçons, ku, par, cé fois u cé.",
+          "caption": "On remplace q par C·u_C."
+        },
+        {
+          "say": "La capacité, cé, est constante : elle sort de la dérivée. On obtient : i, égale, cé fois, dé u cé sur dé té.",
+          "caption": "C est constante, elle sort de la dérivée : i = C·du_C/dt"
+        },
+        {
+          "say": "Pendant la charge, u cé augmente : sa dérivée est positive, donc l'intensité, i, est positive dans le sens choisi.",
+          "caption": "Pendant la charge, du_C/dt > 0, donc i > 0 dans le sens choisi.",
+          "pauseAfter": 0.5
+        }
+      ]
+    },
+    {
+      "id": "S8",
+      "title": "L'équation différentielle",
+      "sentences": [
+        {
+          "say": "D'après la loi d'additivité des tensions : E, égale, u erre, plus u cé.",
+          "caption": "Loi d'additivité des tensions : E = u_R + u_C"
+        },
+        {
+          "say": "La loi d'Ohm donne : u erre, égale, erre fois i.",
+          "caption": "Loi d'Ohm : u_R = R·i"
+        },
+        {
+          "say": "Nous l'avons établi : i, égale, dé ku sur dé té,",
+          "caption": "Nous l'avons établi : i = dq/dt"
+        },
+        {
+          "say": "et, comme, ku, égale, cé fois u cé : i, égale, cé fois, dé u cé sur dé té.",
+          "caption": "et comme q = C·u_C : i = C·du_C/dt"
+        },
+        {
+          "say": "En remplaçant, on obtient l'équation différentielle : erre cé, fois, dé u cé sur dé té, plus u cé, égale E.",
+          "caption": "Équation différentielle : RC·du_C/dt + u_C = E"
+        },
+        {
+          "say": "Remarquons que le produit erre cé a la dimension d'un temps : il s'exprime en secondes.",
+          "caption": "Le produit RC a la dimension d'un temps : il s'exprime en secondes."
+        }
+      ]
+    },
+    {
+      "id": "S9",
+      "title": "Résolution",
+      "sentences": [
+        {
+          "say": "La solution de cette équation s'écrit : u cé de té, égale, A fois exponentielle de moins té sur tau, plus bé.",
+          "caption": "Solution : u_C(t) = A·e^(−t/τ) + B"
+        },
+        {
+          "say": "Sa dérivée vaut : moins A sur tau, fois exponentielle de moins té sur tau.",
+          "caption": "Sa dérivée : du_C/dt = −(A/τ)·e^(−t/τ)"
+        },
+        {
+          "say": "En remplaçant dans l'équation différentielle, on obtient : A, exponentielle de moins té sur tau, facteur de, un moins erre cé sur tau, plus bé, égale E.",
+          "caption": "En remplaçant : A·e^(−t/τ)·(1 − RC/τ) + B = E"
+        },
+        {
+          "say": "Cette égalité est vraie à chaque instant. Il faut donc : bé, égale E, et tau, égale, erre cé.",
+          "caption": "Vraie à chaque instant : B = E et τ = RC"
+        },
+        {
+          "say": "Tau est la constante de temps du dipôle erre cé.",
+          "caption": "τ est la constante de temps du dipôle RC."
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Condition initiale",
+      "sentences": [
+        {
+          "say": "Le condensateur étant initialement déchargé, u cé de zéro, égale zéro.",
+          "caption": "Condensateur initialement déchargé : u_C(0) = 0"
+        },
+        {
+          "say": "La tension aux bornes d'un condensateur est une fonction continue du temps : elle ne peut pas subir de saut.",
+          "caption": "La tension u_C est continue : elle ne peut pas subir de saut."
+        },
+        {
+          "say": "On obtient, A plus E, égale zéro, donc, A, égale, moins E.",
+          "caption": "A + E = 0, donc A = −E"
+        },
+        {
+          "say": "Finalement : u cé de té, égale, E fois, un moins exponentielle de moins té sur tau.",
+          "caption": "u_C(t) = E·(1 − e^(−t/τ))"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Le courant",
+      "sentences": [
+        {
+          "say": "L'intensité du courant s'obtient par : i, égale, cé fois, dé u cé sur dé té.",
+          "caption": "i = C·du_C/dt"
+        },
+        {
+          "say": "Soit : i de té, égale, E sur erre, fois exponentielle de moins té sur tau.",
+          "caption": "i(t) = (E/R)·e^(−t/τ)"
+        },
+        {
+          "say": "À la fermeture de l'interrupteur, le courant passe brusquement de zéro à, E sur erre, ici six milliampères, puis il décroît vers zéro.",
+          "caption": "À t = 0, i passe brusquement de 0 à E/R = 6 mA, puis décroît vers 0."
+        },
+        {
+          "say": "Contrairement à la tension, u cé, l'intensité, i, peut être discontinue.",
+          "caption": "Contrairement à u_C, l'intensité i peut être discontinue."
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Régimes",
+      "sentences": [
+        {
+          "say": "Au bout d'une durée de l'ordre de cinq tau, u cé atteint pratiquement, E, et le courant s'annule.",
+          "caption": "Au bout d'environ 5τ, u_C ≈ E et i ≈ 0."
+        },
+        {
+          "say": "C'est le régime permanent. Avant, c'est le régime transitoire.",
+          "caption": "Régime transitoire, puis régime permanent."
+        },
+        {
+          "say": "En régime permanent, le condensateur chargé se comporte comme un interrupteur ouvert.",
+          "caption": "En régime permanent, le condensateur chargé se comporte comme un interrupteur ouvert."
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Récapitulatif",
+      "sentences": [
+        {
+          "say": "Retenons l'essentiel.",
+          "caption": "Retenons l'essentiel."
+        },
+        {
+          "say": "Pendant la charge, avec, ku, égale, cé fois u cé, et, i, égale, cé fois, dé u cé sur dé té, la tension, u cé, vérifie : erre cé, fois, dé u cé sur dé té, plus u cé, égale E.",
+          "caption": "q = C·u_C et i = C·du_C/dt ; pendant la charge : RC·du_C/dt + u_C = E"
+        },
+        {
+          "say": "Sa solution est : u cé de té, égale, E fois, un moins exponentielle de moins té sur tau, avec, tau, égale, erre cé.",
+          "caption": "u_C(t) = E·(1 − e^(−t/τ)), avec τ = RC"
+        },
+        {
+          "say": "Et l'intensité vaut : i de té, égale, E sur erre, fois exponentielle de moins té sur tau.",
+          "caption": "i(t) = (E/R)·e^(−t/τ)"
+        },
+        {
+          "say": "Dans le prochain épisode, nous verrons comment déterminer tau graphiquement.",
+          "caption": "Prochain épisode : déterminer τ graphiquement."
+        }
+      ]
+    }
+  ]
+}

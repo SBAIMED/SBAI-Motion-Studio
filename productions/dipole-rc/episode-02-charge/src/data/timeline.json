@@ -1,0 +1,519 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "S1",
+   "title": "Accroche",
+   "durationInFrames": 1191,
+   "beats": [
+    60,
+    253,
+    514,
+    764,
+    1004
+   ],
+   "captions": [
+    {
+     "from": 60,
+     "to": 208,
+     "text": "Avant chaque éclair, le flash d'un appareil photo doit d'abord se charger."
+    },
+    {
+     "from": 253,
+     "to": 475,
+     "text": "À l'intérieur : une pile, une carte électronique, le tube du flash… et un composant essentiel."
+    },
+    {
+     "from": 514,
+     "to": 653,
+     "text": "C'est lui qui stocke l'énergie avant chaque éclair : le condensateur."
+    },
+    {
+     "from": 764,
+     "to": 971,
+     "text": "Symbole : deux traits parallèles, les deux armatures séparées par un isolant."
+    },
+    {
+     "from": 1004,
+     "to": 1086,
+     "text": "Comment sa tension évolue-t-elle au cours du temps ?"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "Le montage",
+   "durationInFrames": 1038,
+   "beats": [
+    18,
+    350,
+    541,
+    677
+   ],
+   "captions": [
+    {
+     "from": 18,
+     "to": 335,
+     "text": "Générateur idéal de tension E, conducteur ohmique de résistance R, condensateur de capacité C initialement déchargé."
+    },
+    {
+     "from": 350,
+     "to": 526,
+     "text": "À l'instant t = 0, on bascule l'interrupteur K en position 1."
+    },
+    {
+     "from": 541,
+     "to": 662,
+     "text": "Le dipôle RC est alors soumis à un échelon de tension."
+    },
+    {
+     "from": 677,
+     "to": 1002,
+     "text": "Le courant i est orienté ; u_R et u_C sont fléchées en convention récepteur."
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "Le montage réel",
+   "durationInFrames": 1471,
+   "beats": [
+    18,
+    128,
+    358,
+    638,
+    870,
+    1153,
+    1301
+   ],
+   "captions": [
+    {
+     "from": 18,
+     "to": 113,
+     "text": "Réalisons maintenant ce montage au laboratoire."
+    },
+    {
+     "from": 128,
+     "to": 343,
+     "text": "Borne + du générateur (6 V) → position 1 de l'inverseur K."
+    },
+    {
+     "from": 358,
+     "to": 623,
+     "text": "Borne commune de K → conducteur ohmique 1 kΩ → borne + du condensateur 100 µF."
+    },
+    {
+     "from": 638,
+     "to": 855,
+     "text": "Borne − du condensateur → borne − du générateur : on respecte la polarité."
+    },
+    {
+     "from": 870,
+     "to": 1138,
+     "text": "ExAO : voie d'entrée sur la borne +, masse sur la borne − du condensateur."
+    },
+    {
+     "from": 1153,
+     "to": 1286,
+     "text": "On lance l'enregistrement, puis on bascule K en position 1."
+    },
+    {
+     "from": 1301,
+     "to": 1426,
+     "text": "La courbe de u_C s'affiche aussitôt à l'écran."
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "title": "Observation",
+   "durationInFrames": 482,
+   "beats": [
+    18,
+    93,
+    254
+   ],
+   "captions": [
+    {
+     "from": 18,
+     "to": 78,
+     "text": "Agrandissons la courbe obtenue."
+    },
+    {
+     "from": 93,
+     "to": 239,
+     "text": "La tension u_C ne passe pas instantanément de 0 à E."
+    },
+    {
+     "from": 254,
+     "to": 422,
+     "text": "Elle croît d'abord rapidement, puis de plus en plus lentement, et tend vers E."
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "title": "À la recherche de la capacité C",
+   "durationInFrames": 1980,
+   "beats": [
+    18,
+    261,
+    637,
+    1044,
+    1309,
+    1482,
+    1773
+   ],
+   "captions": [
+    {
+     "from": 18,
+     "to": 246,
+     "text": "Pour expliquer cette courbe, il faut une grandeur clé : la capacité C. Partons à sa recherche."
+    },
+    {
+     "from": 261,
+     "to": 622,
+     "text": "Armature A : charge q > 0 ; armature B : charge −q. q est la quantité d'électricité stockée."
+    },
+    {
+     "from": 637,
+     "to": 1029,
+     "text": "On charge le condensateur (initialement déchargé) avec un générateur de courant : I₀ = 50 µA, constante."
+    },
+    {
+     "from": 1044,
+     "to": 1294,
+     "text": "En série : générateur de courant, interrupteur K, ampèremètre, condensateur (polarité respectée)."
+    },
+    {
+     "from": 1309,
+     "to": 1467,
+     "text": "Un voltmètre branché aux bornes du condensateur mesure u_C."
+    },
+    {
+     "from": 1482,
+     "to": 1758,
+     "text": "À t = 0, on ferme K et on déclenche le chronomètre. L'ampèremètre indique une intensité constante."
+    },
+    {
+     "from": 1773,
+     "to": 1935,
+     "text": "Toutes les 2 s, on relève u_C : elle augmente régulièrement."
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "title": "La relation q = C·u_C",
+   "durationInFrames": 1952,
+   "beats": [
+    18,
+    298,
+    609,
+    756,
+    1022,
+    1256,
+    1642
+   ],
+   "captions": [
+    {
+     "from": 18,
+     "to": 283,
+     "text": "I₀ constante : la charge de l'armature A vaut q = I₀·t"
+    },
+    {
+     "from": 298,
+     "to": 594,
+     "text": "Exemple : t = 4 s → q = 50 µA × 4 s = 200 µC"
+    },
+    {
+     "from": 609,
+     "to": 741,
+     "text": "Traçons q en fonction de u_C."
+    },
+    {
+     "from": 756,
+     "to": 1007,
+     "text": "Droite passant par l'origine : q est proportionnelle à u_C."
+    },
+    {
+     "from": 1022,
+     "to": 1241,
+     "text": "Le coefficient directeur est la capacité C du condensateur : q = C·u_C"
+    },
+    {
+     "from": 1256,
+     "to": 1627,
+     "text": "C = 400 µC / 4 V = 100 µF : c'est la valeur inscrite sur le condensateur."
+    },
+    {
+     "from": 1642,
+     "to": 1916,
+     "text": "Unité : le farad (F). 1 F = 1 C/V ; en pratique, on utilise souvent le µF."
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "title": "De la charge au courant",
+   "durationInFrames": 1351,
+   "beats": [
+    18,
+    231,
+    455,
+    632,
+    763,
+    1054
+   ],
+   "captions": [
+    {
+     "from": 18,
+     "to": 216,
+     "text": "Retour au circuit RC : le courant i est orienté vers l'armature A."
+    },
+    {
+     "from": 231,
+     "to": 440,
+     "text": "Pendant une très courte durée dt, une charge dq arrive sur l'armature A."
+    },
+    {
+     "from": 455,
+     "to": 617,
+     "text": "L'intensité est le débit de charge : i = dq/dt"
+    },
+    {
+     "from": 632,
+     "to": 748,
+     "text": "On remplace q par C·u_C."
+    },
+    {
+     "from": 763,
+     "to": 1039,
+     "text": "C est constante, elle sort de la dérivée : i = C·du_C/dt"
+    },
+    {
+     "from": 1054,
+     "to": 1315,
+     "text": "Pendant la charge, du_C/dt > 0, donc i > 0 dans le sens choisi."
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "title": "L'équation différentielle",
+   "durationInFrames": 1187,
+   "beats": [
+    18,
+    206,
+    338,
+    489,
+    724,
+    991
+   ],
+   "captions": [
+    {
+     "from": 18,
+     "to": 191,
+     "text": "Loi d'additivité des tensions : E = u_R + u_C"
+    },
+    {
+     "from": 206,
+     "to": 323,
+     "text": "Loi d'Ohm : u_R = R·i"
+    },
+    {
+     "from": 338,
+     "to": 474,
+     "text": "Nous l'avons établi : i = dq/dt"
+    },
+    {
+     "from": 489,
+     "to": 709,
+     "text": "et comme q = C·u_C : i = C·du_C/dt"
+    },
+    {
+     "from": 724,
+     "to": 976,
+     "text": "Équation différentielle : RC·du_C/dt + u_C = E"
+    },
+    {
+     "from": 991,
+     "to": 1151,
+     "text": "Le produit RC a la dimension d'un temps : il s'exprime en secondes."
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "title": "Résolution",
+   "durationInFrames": 1119,
+   "beats": [
+    18,
+    255,
+    425,
+    761,
+    981
+   ],
+   "captions": [
+    {
+     "from": 18,
+     "to": 240,
+     "text": "Solution : u_C(t) = A·e^(−t/τ) + B"
+    },
+    {
+     "from": 255,
+     "to": 410,
+     "text": "Sa dérivée : du_C/dt = −(A/τ)·e^(−t/τ)"
+    },
+    {
+     "from": 425,
+     "to": 746,
+     "text": "En remplaçant : A·e^(−t/τ)·(1 − RC/τ) + B = E"
+    },
+    {
+     "from": 761,
+     "to": 966,
+     "text": "Vraie à chaque instant : B = E et τ = RC"
+    },
+    {
+     "from": 981,
+     "to": 1083,
+     "text": "τ est la constante de temps du dipôle RC."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "title": "Condition initiale",
+   "durationInFrames": 802,
+   "beats": [
+    18,
+    202,
+    414,
+    590
+   ],
+   "captions": [
+    {
+     "from": 18,
+     "to": 187,
+     "text": "Condensateur initialement déchargé : u_C(0) = 0"
+    },
+    {
+     "from": 202,
+     "to": 399,
+     "text": "La tension u_C est continue : elle ne peut pas subir de saut."
+    },
+    {
+     "from": 414,
+     "to": 576,
+     "text": "A + E = 0, donc A = −E"
+    },
+    {
+     "from": 590,
+     "to": 766,
+     "text": "u_C(t) = E·(1 − e^(−t/τ))"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "title": "Le courant",
+   "durationInFrames": 908,
+   "beats": [
+    18,
+    214,
+    398,
+    686
+   ],
+   "captions": [
+    {
+     "from": 18,
+     "to": 199,
+     "text": "i = C·du_C/dt"
+    },
+    {
+     "from": 214,
+     "to": 383,
+     "text": "i(t) = (E/R)·e^(−t/τ)"
+    },
+    {
+     "from": 398,
+     "to": 671,
+     "text": "À t = 0, i passe brusquement de 0 à E/R = 6 mA, puis décroît vers 0."
+    },
+    {
+     "from": 686,
+     "to": 872,
+     "text": "Contrairement à u_C, l'intensité i peut être discontinue."
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "title": "Régimes",
+   "durationInFrames": 633,
+   "beats": [
+    18,
+    238,
+    413
+   ],
+   "captions": [
+    {
+     "from": 18,
+     "to": 223,
+     "text": "Au bout d'environ 5τ, u_C ≈ E et i ≈ 0."
+    },
+    {
+     "from": 238,
+     "to": 398,
+     "text": "Régime transitoire, puis régime permanent."
+    },
+    {
+     "from": 413,
+     "to": 597,
+     "text": "En régime permanent, le condensateur chargé se comporte comme un interrupteur ouvert."
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "title": "Récapitulatif",
+   "durationInFrames": 1361,
+   "beats": [
+    18,
+    86,
+    601,
+    886,
+    1091
+   ],
+   "captions": [
+    {
+     "from": 18,
+     "to": 71,
+     "text": "Retenons l'essentiel."
+    },
+    {
+     "from": 86,
+     "to": 586,
+     "text": "q = C·u_C et i = C·du_C/dt ; pendant la charge : RC·du_C/dt + u_C = E"
+    },
+    {
+     "from": 601,
+     "to": 871,
+     "text": "u_C(t) = E·(1 − e^(−t/τ)), avec τ = RC"
+    },
+    {
+     "from": 886,
+     "to": 1076,
+     "text": "i(t) = (E/R)·e^(−t/τ)"
+    },
+    {
+     "from": 1091,
+     "to": 1226,
+     "text": "Prochain épisode : déterminer τ graphiquement."
+    }
+   ]
+  }
+ ],
+ "totalFrames": 15475
+}

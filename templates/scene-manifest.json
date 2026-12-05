@@ -1,0 +1,12 @@
+{
+  "voice": "fr_FR-tom-medium (Piper)",
+  "scenes": [
+    {
+      "id": "S1",
+      "title": "Accroche",
+      "sentences": [
+        { "say": "Forme orale, avec des virgules autour des symboles.", "caption": "Forme écrite avec notation : u_C(t)" }
+      ]
+    }
+  ]
+}
