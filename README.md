@@ -6,6 +6,7 @@ Skill spécialisé pour la conception de leçons vidéo scientifiques avec Remot
 - `SKILL.md` : instructions principales du Skill.
 - `references/` : procédures de production, validation scientifique, implémentation Remotion et connecteurs.
 - `templates/` : storyboard et manifeste de scènes.
+- `productions/` : projets Remotion des leçons (ex. `productions/dipole-rc/episode-02-charge`).
 
 ## Utilisation
 1. Importer le dossier du Skill dans l'environnement qui prend en charge les Skills au format `SKILL.md`.

@@ -1,0 +1,37 @@
+import React from "react";
+import { AbsoluteFill, Audio, Series, staticFile } from "remotion";
+import timeline from "./data/timeline.json";
+import { SceneFrame } from "./components/SceneFrame";
+import { S1Hook } from "./scenes/S1Hook";
+import { S2Montage } from "./scenes/S2Montage";
+import { S3Observation } from "./scenes/S3Observation";
+import { S4Equation } from "./scenes/S4Equation";
+import { S5Resolution } from "./scenes/S5Resolution";
+import { S6Initial } from "./scenes/S6Initial";
+import { S7Courant } from "./scenes/S7Courant";
+import { S8Regimes } from "./scenes/S8Regimes";
+import { S9Recap } from "./scenes/S9Recap";
+import { SceneProps } from "./scenes/types";
+
+const COMPONENTS: Record<string, React.FC<SceneProps>> = {
+  S1: S1Hook, S2: S2Montage, S3: S3Observation, S4: S4Equation, S5: S5Resolution,
+  S6: S6Initial, S7: S7Courant, S8: S8Regimes, S9: S9Recap,
+};
+
+export const Episode02Charge: React.FC = () => (
+  <AbsoluteFill>
+    <Series>
+      {timeline.scenes.map((s, k) => {
+        const C = COMPONENTS[s.id];
+        return (
+          <Series.Sequence key={s.id} durationInFrames={s.durationInFrames} name={`${s.id} ${s.title}`}>
+            <SceneFrame title={s.title} index={k + 1} duration={s.durationInFrames} captions={s.captions} hideHeader={s.id === "S1"}>
+              <C beats={s.beats} duration={s.durationInFrames} />
+            </SceneFrame>
+            <Audio src={staticFile(`audio/${s.id}.mp3`)} />
+          </Series.Sequence>
+        );
+      })}
+    </Series>
+  </AbsoluteFill>
+);

@@ -1,0 +1,207 @@
+{
+  "voice": "fr_FR-tom-medium (Piper, voix masculine)",
+  "scenes": [
+    {
+      "id": "S1",
+      "title": "Accroche",
+      "sentences": [
+        {
+          "say": "Avant chaque éclair, le flash d'un appareil photo doit d'abord se charger.",
+          "caption": "Avant chaque éclair, le flash d'un appareil photo doit d'abord se charger."
+        },
+        {
+          "say": "Pendant ces quelques instants, un composant accumule de l'énergie : le condensateur.",
+          "caption": "Pendant ces quelques instants, un composant accumule de l'énergie : le condensateur."
+        },
+        {
+          "say": "Comment sa tension évolue-t-elle au cours du temps ?",
+          "caption": "Comment sa tension évolue-t-elle au cours du temps ?"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Le montage",
+      "sentences": [
+        {
+          "say": "Considérons un générateur idéal de tension, E, un conducteur ohmique de résistance, erre, et un condensateur de capacité, cé, initialement déchargé.",
+          "caption": "Générateur idéal de tension E, conducteur ohmique de résistance R, condensateur de capacité C initialement déchargé."
+        },
+        {
+          "say": "À l'instant, té égale zéro, on bascule l'interrupteur, ka, en position numéro un.",
+          "caption": "À l'instant t = 0, on bascule l'interrupteur K en position 1."
+        },
+        {
+          "say": "Le dipôle erre cé est alors soumis à un échelon de tension.",
+          "caption": "Le dipôle RC est alors soumis à un échelon de tension."
+        },
+        {
+          "say": "Orientons le circuit : le courant, i, circule dans ce sens, et les tensions, u erre, et, u cé, sont fléchées en convention récepteur.",
+          "caption": "Le courant i est orienté ; u_R et u_C sont fléchées en convention récepteur."
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Observation",
+      "sentences": [
+        {
+          "say": "Branchons un système d'acquisition aux bornes du condensateur.",
+          "caption": "Branchons un système d'acquisition aux bornes du condensateur."
+        },
+        {
+          "say": "La tension, u cé, ne passe pas instantanément de zéro à, E.",
+          "caption": "La tension u_C ne passe pas instantanément de 0 à E."
+        },
+        {
+          "say": "Elle croît d'abord rapidement, puis de plus en plus lentement, et tend vers, E.",
+          "caption": "Elle croît d'abord rapidement, puis de plus en plus lentement, et tend vers E."
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "L'équation différentielle",
+      "sentences": [
+        {
+          "say": "D'après la loi d'additivité des tensions : E, égale, u erre, plus u cé.",
+          "caption": "Loi d'additivité des tensions : E = u_R + u_C"
+        },
+        {
+          "say": "La loi d'Ohm donne : u erre, égale, erre fois i.",
+          "caption": "Loi d'Ohm : u_R = R·i"
+        },
+        {
+          "say": "Or l'intensité du courant est la dérivée de la charge par rapport au temps : i, égale, dé ku sur dé té.",
+          "caption": "L'intensité est la dérivée de la charge : i = dq/dt"
+        },
+        {
+          "say": "Et comme, ku, égale, cé fois u cé, on obtient : i, égale, cé fois, dé u cé sur dé té.",
+          "caption": "Comme q = C·u_C : i = C·du_C/dt"
+        },
+        {
+          "say": "En remplaçant, on obtient l'équation différentielle : erre cé, fois, dé u cé sur dé té, plus u cé, égale E.",
+          "caption": "Équation différentielle : RC·du_C/dt + u_C = E"
+        },
+        {
+          "say": "Remarquons que le produit erre cé a la dimension d'un temps : il s'exprime en secondes.",
+          "caption": "Le produit RC a la dimension d'un temps : il s'exprime en secondes."
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "Résolution",
+      "sentences": [
+        {
+          "say": "La solution de cette équation s'écrit : u cé de té, égale, A fois exponentielle de moins té sur tau, plus bé.",
+          "caption": "Solution : u_C(t) = A·e^(−t/τ) + B"
+        },
+        {
+          "say": "Sa dérivée vaut : moins A sur tau, fois exponentielle de moins té sur tau.",
+          "caption": "Sa dérivée : du_C/dt = −(A/τ)·e^(−t/τ)"
+        },
+        {
+          "say": "En remplaçant dans l'équation différentielle, on obtient : A, exponentielle de moins té sur tau, facteur de, un moins erre cé sur tau, plus bé, égale E.",
+          "caption": "En remplaçant : A·e^(−t/τ)·(1 − RC/τ) + B = E"
+        },
+        {
+          "say": "Cette égalité est vraie à chaque instant. Il faut donc : bé, égale E, et tau, égale, erre cé.",
+          "caption": "Vraie à chaque instant : B = E et τ = RC"
+        },
+        {
+          "say": "Tau est la constante de temps du dipôle erre cé.",
+          "caption": "τ est la constante de temps du dipôle RC."
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "Condition initiale",
+      "sentences": [
+        {
+          "say": "Le condensateur étant initialement déchargé, u cé de zéro, égale zéro.",
+          "caption": "Condensateur initialement déchargé : u_C(0) = 0"
+        },
+        {
+          "say": "La tension aux bornes d'un condensateur est une fonction continue du temps : elle ne peut pas subir de saut.",
+          "caption": "La tension u_C est continue : elle ne peut pas subir de saut."
+        },
+        {
+          "say": "On obtient, A plus E, égale zéro, donc, A, égale, moins E.",
+          "caption": "A + E = 0, donc A = −E"
+        },
+        {
+          "say": "Finalement : u cé de té, égale, E fois, un moins exponentielle de moins té sur tau.",
+          "caption": "u_C(t) = E·(1 − e^(−t/τ))"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "title": "Le courant",
+      "sentences": [
+        {
+          "say": "L'intensité du courant s'obtient par : i, égale, cé fois, dé u cé sur dé té.",
+          "caption": "i = C·du_C/dt"
+        },
+        {
+          "say": "Soit : i de té, égale, E sur erre, fois exponentielle de moins té sur tau.",
+          "caption": "i(t) = (E/R)·e^(−t/τ)"
+        },
+        {
+          "say": "À la fermeture de l'interrupteur, le courant passe brusquement de zéro à, E sur erre, ici six milliampères, puis il décroît vers zéro.",
+          "caption": "À t = 0, i passe brusquement de 0 à E/R = 6 mA, puis décroît vers 0."
+        },
+        {
+          "say": "Contrairement à la tension, u cé, l'intensité, i, peut être discontinue.",
+          "caption": "Contrairement à u_C, l'intensité i peut être discontinue."
+        }
+      ]
+    },
+    {
+      "id": "S8",
+      "title": "Régimes",
+      "sentences": [
+        {
+          "say": "Au bout d'une durée de l'ordre de cinq tau, u cé atteint pratiquement, E, et le courant s'annule.",
+          "caption": "Au bout d'environ 5τ, u_C ≈ E et i ≈ 0."
+        },
+        {
+          "say": "C'est le régime permanent. Avant, c'est le régime transitoire.",
+          "caption": "Régime transitoire, puis régime permanent."
+        },
+        {
+          "say": "En régime permanent, le condensateur chargé se comporte comme un interrupteur ouvert.",
+          "caption": "En régime permanent, le condensateur chargé se comporte comme un interrupteur ouvert."
+        }
+      ]
+    },
+    {
+      "id": "S9",
+      "title": "Récapitulatif",
+      "sentences": [
+        {
+          "say": "Retenons l'essentiel.",
+          "caption": "Retenons l'essentiel."
+        },
+        {
+          "say": "Pendant la charge, u cé vérifie : erre cé, fois, dé u cé sur dé té, plus u cé, égale E.",
+          "caption": "RC·du_C/dt + u_C = E"
+        },
+        {
+          "say": "Sa solution est : u cé de té, égale, E fois, un moins exponentielle de moins té sur tau, avec, tau, égale, erre cé.",
+          "caption": "u_C(t) = E·(1 − e^(−t/τ)), avec τ = RC"
+        },
+        {
+          "say": "Et l'intensité vaut : i de té, égale, E sur erre, fois exponentielle de moins té sur tau.",
+          "caption": "i(t) = (E/R)·e^(−t/τ)"
+        },
+        {
+          "say": "Dans le prochain épisode, nous verrons comment déterminer tau graphiquement.",
+          "caption": "Prochain épisode : déterminer τ graphiquement."
+        }
+      ]
+    }
+  ]
+}
